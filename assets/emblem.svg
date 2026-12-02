@@ -1,15 +1,15 @@
 <svg width="260" height="260" viewBox="0 0 260 260" fill="none" xmlns="http://www.w3.org/2000/svg">
   <rect width="260" height="260" rx="16" fill="#09090b"/>
-  <!-- Diagonal Red Starburst -->
-  <polygon points="130,18 158,92 238,88 172,138 202,216 130,170 58,216 88,138 22,88 102,92" fill="#dc2626" fill-opacity="0.9"/>
+  <!-- Diagonal Blue Starburst -->
+  <polygon points="130,18 158,92 238,88 172,138 202,216 130,170 58,216 88,138 22,88 102,92" fill="#2563eb" fill-opacity="0.9"/>
   <polygon points="130,36 150,96 212,94 162,134 184,194 130,158 76,194 98,134 48,94 110,96" fill="#09090b"/>
 
   <!-- Cyber Shield Emblem -->
   <path d="M130 52 L188 76 V126 C188 164 163 193 130 206 C97 193 72 164 72 126 V76 Z" fill="#111115" stroke="#f8fafc" stroke-width="4"/>
-  <path d="M130 66 L175 85 V124 C175 154 155 178 130 189 C105 178 85 154 85 124 V85 Z" fill="#dc2626"/>
+  <path d="M130 66 L175 85 V124 C175 154 155 178 130 189 C105 178 85 154 85 124 V85 Z" fill="#2563eb"/>
 
   <!-- OSINT Eye / Radar Crosshair -->
   <path d="M96 126 Q130 96 164 126 Q130 156 96 126 Z" fill="#09090b" stroke="#f8fafc" stroke-width="3"/>
   <circle cx="130" cy="126" r="12" fill="#f8fafc"/>
-  <circle cx="130" cy="126" r="5" fill="#dc2626"/>
+  <circle cx="130" cy="126" r="5" fill="#2563eb"/>
 </svg>

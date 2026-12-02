@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PUBLIC%20REPOS-4-dc2626?style=for-the-badge&logo=github&logoColor=white" alt="Public Repos" />
-  <img src="https://img.shields.io/badge/CONTRIBUTIONS-58-dc2626?style=for-the-badge&logo=git&logoColor=white" alt="Contributions" />
-  <img src="https://img.shields.io/badge/FOLLOWERS-2-dc2626?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Followers" />
+  <img src="https://img.shields.io/badge/PUBLIC%20REPOS-4-2563eb?style=for-the-badge&logo=github&logoColor=white" alt="Public Repos" />
+  <img src="https://img.shields.io/badge/CONTRIBUTIONS-58-2563eb?style=for-the-badge&logo=git&logoColor=white" alt="Contributions" />
+  <img src="https://img.shields.io/badge/FOLLOWERS-2-2563eb?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Followers" />
 </p>
 
 <br/>
@@ -32,17 +32,17 @@ Based in **Kigali, Rwanda** 🇷🇼 — focused on computer networks, defensive
 
 <p align="center">
   <a href="https://www.linkedin.com/in/3lbasry">
-    <img src="https://img.shields.io/badge/LINKEDIN-dc2626?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-2563eb?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://www.instagram.com/3lbasry/">
-    <img src="https://img.shields.io/badge/INSTAGRAM-dc2626?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    <img src="https://img.shields.io/badge/INSTAGRAM-2563eb?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
   <a href="https://github.com/3lbasry">
-    <img src="https://img.shields.io/badge/GITHUB-dc2626?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GITHUB-2563eb?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
 
-> [!CAUTION]
+> [!NOTE]
 > **Security is never finished — it only gets sharper.**
 > Everything you see here is built with hands-on labs, curiosity, and persistence. Always open to technical discussions, lab ideas, and collaborative learning.
 
