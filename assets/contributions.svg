@@ -1,0 +1,49 @@
+<svg width="900" height="210" viewBox="0 0 900 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="areaRed" x1="0" y1="45" x2="0" y2="175" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ef233c" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ef233c" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="208" rx="10" fill="#09090b" stroke="#27272a" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="450" y="30" text-anchor="middle" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">
+    Contribution &amp; Lab Activity (58 contributions in the last year)
+  </text>
+
+  <!-- Gridlines -->
+  <g stroke="#27272a" stroke-width="1" stroke-dasharray="3 3">
+    <line x1="60" y1="55" x2="860" y2="55"/>
+    <line x1="60" y1="95" x2="860" y2="95"/>
+    <line x1="60" y1="135" x2="860" y2="135"/>
+    <line x1="60" y1="175" x2="860" y2="175"/>
+  </g>
+  <line x1="60" y1="45" x2="60" y2="175" stroke="#3f3f46" stroke-width="1.2"/>
+  <line x1="60" y1="175" x2="860" y2="175" stroke="#3f3f46" stroke-width="1.2"/>
+
+  <!-- Y-Axis Labels -->
+  <text x="48" y="59" text-anchor="end" fill="#71717a" font-family="ui-monospace, monospace" font-size="11">High</text>
+  <text x="48" y="99" text-anchor="end" fill="#71717a" font-family="ui-monospace, monospace" font-size="11">Med</text>
+  <text x="48" y="139" text-anchor="end" fill="#71717a" font-family="ui-monospace, monospace" font-size="11">Low</text>
+  <text x="48" y="178" text-anchor="end" fill="#71717a" font-family="ui-monospace, monospace" font-size="11">0</text>
+
+  <!-- Smooth Red Activity Area & Curve -->
+  <path d="M 60 165 C 130 165, 160 148, 220 150 C 280 152, 310 132, 380 136 C 440 140, 480 160, 540 145 C 600 130, 640 98, 700 84 C 760 70, 800 58, 860 66 L 860 175 L 60 175 Z" fill="url(#areaRed)"/>
+  <path d="M 60 165 C 130 165, 160 148, 220 150 C 280 152, 310 132, 380 136 C 440 140, 480 160, 540 145 C 600 130, 640 98, 700 84 C 760 70, 800 58, 860 66" stroke="#ef233c" stroke-width="2.8" fill="none"/>
+
+  <!-- Data Points -->
+  <circle cx="60" cy="165" r="3.5" fill="#ef233c" stroke="#09090b" stroke-width="1.5"/>
+  <circle cx="220" cy="150" r="3.5" fill="#ef233c" stroke="#09090b" stroke-width="1.5"/>
+  <circle cx="380" cy="136" r="3.5" fill="#ef233c" stroke="#09090b" stroke-width="1.5"/>
+  <circle cx="540" cy="145" r="3.5" fill="#ef233c" stroke="#09090b" stroke-width="1.5"/>
+  <circle cx="700" cy="84" r="4" fill="#f8fafc" stroke="#ef233c" stroke-width="2"/>
+  <circle cx="860" cy="66" r="4.5" fill="#f8fafc" stroke="#ef233c" stroke-width="2.5"/>
+
+  <!-- X-Axis Labels -->
+  <text x="60" y="195" text-anchor="middle" fill="#71717a" font-family="ui-monospace, monospace" font-size="11">Q1</text>
+  <text x="326" y="195" text-anchor="middle" fill="#71717a" font-family="ui-monospace, monospace" font-size="11">Q2</text>
+  <text x="593" y="195" text-anchor="middle" fill="#71717a" font-family="ui-monospace, monospace" font-size="11">Q3</text>
+  <text x="850" y="195" text-anchor="middle" fill="#ef233c" font-family="ui-monospace, monospace" font-size="11" font-weight="700">NOW</text>
+</svg>
