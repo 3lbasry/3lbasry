@@ -1,40 +1,63 @@
-<h1 align="center">Elhassan Elbasry</h1>
-
 <p align="center">
-  <b>Networking & Cybersecurity student</b> ✦ <b>Design & Digital Projects</b>
-  <br/>
-  Kigali, Rwanda
+  <img src="./assets/banner.svg" alt="Elhassan Elbasry — Networking & Cybersecurity · Design & Digital Projects" width="100%" />
 </p>
 
+<h2 align="center">About Me</h2>
+
+I'm **Elhassan Elbasry**, based in **Kigali, Rwanda** 🇷🇼. I'm a **Networking & Cybersecurity** student building toward a career in cloud and security, while crafting **motion graphics, brand identity, UI/UX, and web projects**.
+
+- 🛡️ **Studying:** Networking, Linux, Cloud & Cybersecurity fundamentals
+- 🎨 **Designing:** Motion graphics, brand identity, UI/UX & visual storytelling
+- 💻 **Building:** Landing pages, web apps (`TypeScript`, `Python`, `JavaScript`), and security labs
+- 📝 **Sharing:** What I learn and build along the way — learning in public
+- 🤝 **Open to:** Collaborations, freelance design/web work, and cybersecurity opportunities
+
+---
+
+<h2 align="center">Languages and activity</h2>
+
 <p align="center">
-  <a href="">Portfolio</a> ✦
-  <a href="https://www.linkedin.com/in/3lbasry">LinkedIn</a> ✦
-  <a href="https://www.instagram.com/3lbasry/">Instagram</a>
+  <img src="./assets/stats.svg" alt="Language Radar, Top Languages, and GitHub Activity" width="100%" />
 </p>
 
 ---
 
-### About
+<h2 align="center">Tech & Focus</h2>
 
-I'm a Networking student building toward a career in cloud and cybersecurity.
-Alongside my studies, I design and build digital projects: motion graphics, landing pages, and app concepts.
-I share what I learn and what I build along the way.
-
-### Now
-
-- Learning networking and security 
-- Building portfolio projects in design and web
-- Documenting the journey
-
-### What I work on
+<p align="center">
+  <img src="https://img.shields.io/badge/Linux-0f172a?style=for-the-badge&logo=linux&logoColor=2dd4bf" alt="Linux" />
+  <img src="https://img.shields.io/badge/Cybersecurity-0f172a?style=for-the-badge&logo=hackthebox&logoColor=2dd4bf" alt="Cybersecurity" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnu-bash&logoColor=2dd4bf" alt="Bash" />
+  <img src="https://img.shields.io/badge/After_Effects-00005B?style=for-the-badge&logo=adobeaftereffects&logoColor=9999FF" alt="After Effects" />
+  <img src="https://img.shields.io/badge/Figma-1E1E1E?style=for-the-badge&logo=figma&logoColor=F24E1E" alt="Figma" />
+</p>
 
 | Area | What it looks like |
-| --- | --- |
-| Networking & Security | Content, labs, and notes as I learn |
-| Design | Brand identity, UI/UX, motion graphics |
-| Digital builds | Landing pages, web projects, app concepts |
+| :--- | :--- |
+| 🛡️ **Networking & Security** | Labs, notes, automation scripts, and cloud/security fundamentals |
+| 🎨 **Design & Motion** | Brand identity, UI/UX, and kinetic motion graphics |
+| 💻 **Digital Builds** | Landing pages, interactive web projects, and app concepts |
 
-### Work with me
+---
 
-Open to collaborations and project work.
-Message me on [LinkedIn](https://www.linkedin.com/in/3lbasry) or [Instagram](https://www.instagram.com/3lbasry/) 
+<h2 align="center">Contacts</h2>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/3lbasry">
+    <img src="https://img.shields.io/badge/LinkedIn-0d9488?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/3lbasry/">
+    <img src="https://img.shields.io/badge/Instagram-0d9488?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://github.com/3lbasry">
+    <img src="https://img.shields.io/badge/GitHub-0d9488?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="./assets/footer.svg" alt="Security · Networking · Motion & Web" width="100%" />
+</p>
