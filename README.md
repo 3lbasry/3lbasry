@@ -14,7 +14,7 @@
 
 <h3 align="center">Hi, I'm Elbasry 👋 — Who Am I?</h3>
 
-**Networking Undergraduate (Year 1) | Cloud Security & IAM Track**
+**Networking Undergraduate | Cloud Security & IAM**
 
 Based in **Kigali, Rwanda** 🇷🇼 — focused on **Cloud Security** with **Identity & Access Management (IAM)** as my core entry wedge: securing cloud identities, network boundaries, resource configurations, and monitoring. I build and document hands-on **Proof of Work** labs rather than collecting theory.
 
