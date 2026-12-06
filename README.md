@@ -10,7 +10,7 @@
 
 <br/>
 
-<img align="left" width="245" src="./assets/emblem.svg" alt="Elbasry Cloud Security & IAM Emblem" />
+<img align="left" width="245" src="./assets/emblem-cloud.svg" alt="Elbasry Cloud Security & IAM Emblem" />
 
 <h3 align="center">Hi, I'm Elbasry 👋 — Who Am I?</h3>
 
