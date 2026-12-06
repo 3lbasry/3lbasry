@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Elbasry — Cloud Security · IAM · AWS · Microsoft Entra ID" width="100%" />
+  <img src="./assets/banner.svg?v=2" alt="Elbasry — Cloud Security · IAM · AWS · Microsoft Entra ID" width="100%" />
 </p>
 
 <p align="center">
@@ -55,5 +55,5 @@ Based in **Kigali, Rwanda** 🇷🇼 — focused on **Cloud Security** with **Id
 </p>
 
 <p align="center">
-  <img src="./assets/bento.svg" alt="Core Stack, Current Mission, and Stats" width="100%" />
+  <img src="./assets/bento.svg?v=2" alt="Core Stack, Current Mission, and Stats" width="100%" />
 </p>
