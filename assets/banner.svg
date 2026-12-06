@@ -33,7 +33,7 @@
   <g transform="translate(64, 134) rotate(-1.5)">
     <rect x="0" y="0" width="435" height="32" fill="#09090b"/>
     <text x="16" y="21" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="700" letter-spacing="1.2">
-      BLUE TEAM · SOC · OSINT · CLOUD SECURITY
+      CLOUD SECURITY · IAM · AWS · ENTRA ID
     </text>
   </g>
 
