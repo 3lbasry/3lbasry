@@ -1,28 +1,28 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Elbasry — Blue Team · SOC · OSINT · Cloud Security" width="100%" />
+  <img src="./assets/banner.svg" alt="Elbasry — Cloud Security · IAM · AWS · Microsoft Entra ID" width="100%" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/PUBLIC%20REPOS-4-2563eb?style=for-the-badge&logo=github&logoColor=white" alt="Public Repos" />
-  <img src="https://img.shields.io/badge/CONTRIBUTIONS-58-2563eb?style=for-the-badge&logo=git&logoColor=white" alt="Contributions" />
+  <img src="https://img.shields.io/badge/FOCUS-CLOUD%20SECURITY%20%26%20IAM-2563eb?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Focus: Cloud Security & IAM" />
   <img src="https://img.shields.io/badge/FOLLOWERS-2-2563eb?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Followers" />
 </p>
 
 <br/>
 
-<img align="left" width="245" src="./assets/emblem.svg" alt="Elbasry Blue Team & OSINT Emblem" />
+<img align="left" width="245" src="./assets/emblem.svg" alt="Elbasry Cloud Security & IAM Emblem" />
 
 <h3 align="center">Hi, I'm Elbasry 👋 — Who Am I?</h3>
 
-**Networking Undergraduate | Aspiring SOC Analyst (Blue Team) & Cloud Security Engineer**
+**Networking Undergraduate (Year 1) | Cloud Security & IAM Track**
 
-Based in **Kigali, Rwanda** 🇷🇼 — focused on computer networks, defensive security operations, OSINT & recon workflows, log analysis, and hands-on lab environments. I document practical experiments, detection concepts, and security tooling as I build toward cloud security.
+Based in **Kigali, Rwanda** 🇷🇼 — focused on **Cloud Security** with **Identity & Access Management (IAM)** as my core entry wedge: securing cloud identities, network boundaries, resource configurations, and monitoring. I build and document hands-on **Proof of Work** labs rather than collecting theory.
 
-- 🎯 **Networking & Systems:** Core protocols, packet/traffic flow, Linux administration, and infrastructure fundamentals.
-- 🛡️ **Blue Team & SOC:** Alert triage, log investigation, threat awareness, and repeatable local detection labs.
-- 🕵️ **OSINT & Recon Utilities:** Practical scripts and workflows built for real investigation and enumeration tasks.
-- ☁️ **Cloud Security Foundations:** Cloud architectures, IAM/access concepts, and local cloud emulation with `Docker` & `LocalStack`.
-- 📂 **Study & Lab Notes:** Clean technical breakdowns, reproducible lab setups, and automation scripts.
+- 🔐 **Identity & Access Management (IAM):** Least privilege, `IAM Roles & Policies (JSON)`, `STS`, `IAM Access Analyzer`, plus **Microsoft Entra ID** (`JML`, `SSO`, `MFA`, `Conditional Access`, `Access Reviews`).
+- ☁️ **AWS Security Labs:** `VPC` isolation (`Public/Private Subnets`), `Security Groups`, `S3` encryption & public-access hardening, `CloudTrail`, `Security Hub`, and `GuardDuty`.
+- 🌐 **Networking & Foundations:** `IP/CIDR`, `Subnetting`, `DNS`, `Routing`, `PKI/TLS`, `SAML/OIDC`, and `Zero Trust` principles.
+- 🧪 **Lab Methodology:** **`Break it -> Catch it -> Fix it -> Write it up`** — intentionally misconfiguring cloud resources, catching the activity in logs, hardening with preventive policies, and publishing clear write-ups.
+- 🎨 **Product & Creative (`@3lbasry`):** Digital Product Builder — web UI, motion graphics, and brand identity alongside cloud security.
 
 <br clear="left"/>
 
@@ -43,8 +43,8 @@ Based in **Kigali, Rwanda** 🇷🇼 — focused on computer networks, defensive
 </p>
 
 > [!NOTE]
-> **Security is never finished — it only gets sharper.**
-> Everything you see here is built with hands-on labs, curiosity, and persistence. Always open to technical discussions, lab ideas, and collaborative learning.
+> **Break it → Catch it → Fix it → Write it up.**
+> Everything here is built through hands-on AWS & Entra ID labs, real misconfiguration hunting, and documented Proof of Work. Always open to cloud security collaborations and technical discussions.
 
 <p align="center">
   <img src="./assets/header-contributions.svg" alt="My Contributions" />
