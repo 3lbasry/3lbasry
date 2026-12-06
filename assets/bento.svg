@@ -20,20 +20,20 @@
   </g>
   <g transform="translate(157, 68)">
     <rect width="122" height="52" rx="8" fill="#18181b" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.2"/>
-    <text x="61" y="25" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="13" font-weight="700">Docker</text>
-    <text x="61" y="41" text-anchor="middle" fill="#a1a1aa" font-family="ui-sans-serif, sans-serif" font-size="10">Local Labs</text>
+    <text x="61" y="25" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="13" font-weight="700">AWS IAM</text>
+    <text x="61" y="41" text-anchor="middle" fill="#a1a1aa" font-family="ui-sans-serif, sans-serif" font-size="10">Roles &amp; Policies</text>
   </g>
   <g transform="translate(290, 68)">
     <rect width="122" height="52" rx="8" fill="#18181b" stroke="#a855f7" stroke-opacity="0.6" stroke-width="1.2"/>
-    <text x="61" y="25" text-anchor="middle" fill="#c084fc" font-family="ui-monospace, monospace" font-size="13" font-weight="700">LocalStack</text>
-    <text x="61" y="41" text-anchor="middle" fill="#a1a1aa" font-family="ui-sans-serif, sans-serif" font-size="10">Cloud Emulation</text>
+    <text x="61" y="25" text-anchor="middle" fill="#c084fc" font-family="ui-monospace, monospace" font-size="13" font-weight="700">AWS VPC &amp; S3</text>
+    <text x="61" y="41" text-anchor="middle" fill="#a1a1aa" font-family="ui-sans-serif, sans-serif" font-size="10">Network &amp; Storage</text>
   </g>
 
   <!-- Row 2 -->
   <g transform="translate(24, 132)">
     <rect width="122" height="52" rx="8" fill="#18181b" stroke="#3b82f6" stroke-opacity="0.6" stroke-width="1.2"/>
     <text x="61" y="25" text-anchor="middle" fill="#60a5fa" font-family="ui-monospace, monospace" font-size="13" font-weight="700">Python</text>
-    <text x="61" y="41" text-anchor="middle" fill="#a1a1aa" font-family="ui-sans-serif, sans-serif" font-size="10">Sec &amp; Recon</text>
+    <text x="61" y="41" text-anchor="middle" fill="#a1a1aa" font-family="ui-sans-serif, sans-serif" font-size="10">Cloud Automation</text>
   </g>
   <g transform="translate(157, 132)">
     <rect width="122" height="52" rx="8" fill="#18181b" stroke="#22c55e" stroke-opacity="0.6" stroke-width="1.2"/>
@@ -49,37 +49,37 @@
   <!-- Row 3 -->
   <g transform="translate(24, 196)">
     <rect width="122" height="52" rx="8" fill="#18181b" stroke="#3b82f6" stroke-opacity="0.7" stroke-width="1.2"/>
-    <text x="61" y="25" text-anchor="middle" fill="#60a5fa" font-family="ui-monospace, monospace" font-size="13" font-weight="700">SOC / Blue</text>
-    <text x="61" y="41" text-anchor="middle" fill="#a1a1aa" font-family="ui-sans-serif, sans-serif" font-size="10">Triage &amp; Logs</text>
+    <text x="61" y="25" text-anchor="middle" fill="#60a5fa" font-family="ui-monospace, monospace" font-size="13" font-weight="700">Entra ID</text>
+    <text x="61" y="41" text-anchor="middle" fill="#a1a1aa" font-family="ui-sans-serif, sans-serif" font-size="10">JML &amp; Cond. Access</text>
   </g>
   <g transform="translate(157, 196)">
     <rect width="122" height="52" rx="8" fill="#18181b" stroke="#14b8a6" stroke-opacity="0.6" stroke-width="1.2"/>
-    <text x="61" y="25" text-anchor="middle" fill="#2dd4bf" font-family="ui-monospace, monospace" font-size="13" font-weight="700">OSINT</text>
-    <text x="61" y="41" text-anchor="middle" fill="#a1a1aa" font-family="ui-sans-serif, sans-serif" font-size="10">Recon &amp; Intel</text>
+    <text x="61" y="25" text-anchor="middle" fill="#2dd4bf" font-family="ui-monospace, monospace" font-size="13" font-weight="700">CloudTrail</text>
+    <text x="61" y="41" text-anchor="middle" fill="#a1a1aa" font-family="ui-sans-serif, sans-serif" font-size="10">GuardDuty &amp; Logs</text>
   </g>
   <g transform="translate(290, 196)">
     <rect width="122" height="52" rx="8" fill="#18181b" stroke="#3178c6" stroke-opacity="0.7" stroke-width="1.2"/>
-    <text x="61" y="25" text-anchor="middle" fill="#93c5fd" font-family="ui-monospace, monospace" font-size="13" font-weight="700">TypeScript</text>
-    <text x="61" y="41" text-anchor="middle" fill="#a1a1aa" font-family="ui-sans-serif, sans-serif" font-size="10">Web &amp; Tooling</text>
+    <text x="61" y="25" text-anchor="middle" fill="#93c5fd" font-family="ui-monospace, monospace" font-size="13" font-weight="700">Terraform</text>
+    <text x="61" y="41" text-anchor="middle" fill="#a1a1aa" font-family="ui-sans-serif, sans-serif" font-size="10">IaC &amp; Hardening</text>
   </g>
 
   <!-- RIGHT TOP: Bright Blue Focus Card (448x124) -->
   <rect x="451" y="1" width="448" height="124" rx="10" fill="#2563eb"/>
   <text x="473" y="34" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="17" font-weight="800">
-    🛡️ Current Mission: Blue Team &amp; Cloud Sec
+    ☁️ Current Mission: Cloud Security &amp; IAM
   </text>
   <text x="473" y="60" fill="#dbeafe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">
-    Building reproducible local labs, log investigation workflows,
+    Securing cloud identities, AWS infrastructure &amp; Entra ID,
   </text>
   <text x="473" y="79" fill="#dbeafe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">
-    OSINT utilities, and IAM/cloud security foundations.
+    and documenting Break-Catch-Fix Proof of Work labs.
   </text>
   <rect x="473" y="93" width="108" height="20" rx="10" fill="#09090b" fill-opacity="0.35"/>
   <text x="527" y="107" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">Networking</text>
   <rect x="589" y="93" width="110" height="20" rx="10" fill="#09090b" fill-opacity="0.35"/>
-  <text x="644" y="107" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">SOC Analyst</text>
+  <text x="644" y="107" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">IAM &amp; Entra ID</text>
   <rect x="707" y="93" width="84" height="20" rx="10" fill="#09090b" fill-opacity="0.35"/>
-  <text x="749" y="107" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">OSINT</text>
+  <text x="749" y="107" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">CloudTrail</text>
 
   <!-- RIGHT BOTTOM: 3-Column Streak / Stats Card (448x130) -->
   <rect x="451" y="139" width="448" height="130" rx="10" fill="#09090b" stroke="#27272a" stroke-width="1.5"/>
@@ -96,7 +96,7 @@
   <!-- Col 2: Center Ring -->
   <circle cx="675" cy="188" r="26" stroke="#27272a" stroke-width="4" fill="none"/>
   <path d="M 675 162 A 26 26 0 1 1 651 198" stroke="#3b82f6" stroke-width="4" stroke-linecap="round" fill="none"/>
-  <text x="675" y="193" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="13" font-weight="800">SOC</text>
+  <text x="675" y="193" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="13" font-weight="800">IAM</text>
   <text x="675" y="234" text-anchor="middle" fill="#3b82f6" font-family="ui-sans-serif, sans-serif" font-size="11.5" font-weight="700">Active Focus</text>
 
   <!-- Col 3: Public Commits -->
