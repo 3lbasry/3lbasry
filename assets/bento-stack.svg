@@ -1,0 +1,49 @@
+<svg width="850" height="176" viewBox="0 0 850 176" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="clip-stack">
+      <rect width="850" height="176" rx="18"/>
+    </clipPath>
+    <radialGradient id="sg1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#1e40af" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#1e40af" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sg2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#0f766e" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0f766e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g clip-path="url(#clip-stack)">
+    <rect width="850" height="176" rx="18" fill="#0b0e17"/>
+    <circle cx="240" cy="140" r="200" fill="url(#sg1)">
+      <animate attributeName="cx" values="220;340;220" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="640" cy="40" r="190" fill="url(#sg2)">
+      <animate attributeName="cx" values="640;530;640" dur="13s" repeatCount="indefinite"/>
+    </circle>
+
+    <text x="425" y="40" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="3.5">STACK &amp; PLATFORMS</text>
+    <rect x="81" y="60" width="84" height="32" rx="8" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.11"/>
+    <text x="123.0" y="80" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">AWS VPC</text>
+    <rect x="177" y="60" width="140" height="32" rx="8" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.11"/>
+    <text x="247.0" y="80" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">IAM & Policies</text>
+    <rect x="329" y="60" width="72" height="32" rx="8" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.11"/>
+    <text x="365.0" y="80" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">S3</text>
+    <rect x="413" y="60" width="108" height="32" rx="8" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.11"/>
+    <text x="467.0" y="80" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">CloudTrail</text>
+    <rect x="533" y="60" width="100" height="32" rx="8" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.11"/>
+    <text x="583.0" y="80" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">GuardDuty</text>
+    <rect x="645" y="60" width="124" height="32" rx="8" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.11"/>
+    <text x="707.0" y="80" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Security Hub</text>
+    <rect x="143" y="106" width="92" height="32" rx="8" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.11"/>
+    <text x="189.0" y="126" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Entra ID</text>
+    <rect x="247" y="106" width="172" height="32" rx="8" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.11"/>
+    <text x="333.0" y="126" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Conditional Access</text>
+    <rect x="431" y="106" width="72" height="32" rx="8" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.11"/>
+    <text x="467.0" y="126" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">JML</text>
+    <rect x="515" y="106" width="108" height="32" rx="8" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.11"/>
+    <text x="569.0" y="126" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Networking</text>
+    <rect x="635" y="106" width="72" height="32" rx="8" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.11"/>
+    <text x="671.0" y="126" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Linux</text>
+  </g>
+  <rect x="0.5" y="0.5" width="849" height="175" rx="17.5" stroke="#ffffff" stroke-opacity="0.1"/>
+</svg>
